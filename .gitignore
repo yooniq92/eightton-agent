@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.lock
+.ruff_cache/
+.pytest_cache/
+*.log
+.pids
+*.png
+.playwright-mcp/
+reference/
+test_*.py
